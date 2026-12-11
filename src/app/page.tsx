@@ -6,9 +6,22 @@ import { STATS } from "@/lib/site";
 
 const stats = [
   { value: STATS.brands, label: "Brands on retainer" },
-  { value: STATS.revenueUsd, label: `Monthly revenue managed (${STATS.revenueInr})` },
-  { value: STATS.adSpendUsd, label: `Monthly ad spend managed (${STATS.adSpendInr})` },
+  { value: STATS.revenueUsd, label: "Monthly revenue managed", sub: STATS.revenueInr },
+  { value: STATS.adSpendUsd, label: "Monthly ad spend managed", sub: STATS.adSpendInr },
   { value: STATS.founded, label: "Working with sellers since" },
+];
+
+const heroMarkets = [
+  { name: "Amazon US", sites: "Amazon.com" },
+  { name: "Amazon UK & EU", sites: ".co.uk · .de · .fr · .it · .es" },
+  { name: "Amazon UAE & Noon", sites: "Amazon.ae · noon.com" },
+  { name: "Global Selling", sites: "Indian brands going abroad" },
+];
+
+const heroPlans = [
+  { name: "Ads management", price: "10% of ad spend" },
+  { name: "Growth retainer", price: "$1,500/mo" },
+  { name: "Outcome-based", price: "$750/mo + results" },
 ];
 
 const handled = [
@@ -32,8 +45,8 @@ export default function Home() {
     <>
       {/* HERO */}
       <section className="border-b border-border bg-white">
-        <div className="container-px mx-auto max-w-6xl py-16 md:py-24">
-          <div className="max-w-3xl animate-[fadeUp_0.6s_ease-out]">
+        <div className="container-px mx-auto grid max-w-6xl items-center gap-12 py-16 md:grid-cols-[1.15fr_1fr] md:py-24">
+          <div className="animate-[fadeUp_0.6s_ease-out]">
             <div className="inline-flex items-center gap-2 rounded-full border border-border bg-ice px-3 py-1 text-xs font-medium text-slate-700">
               <Globe2 size={14} /> Amazon US · UK · EU · UAE · Noon
             </div>
@@ -60,6 +73,27 @@ export default function Home() {
               </Link>
             </div>
           </div>
+
+          <div className="rounded-xl border border-border bg-slate-950 p-6 text-white shadow-xl shadow-slate-950/10">
+            <div className="text-xs font-medium uppercase tracking-wide text-slate-400">Markets we run</div>
+            <ul className="mt-4 divide-y divide-slate-800">
+              {heroMarkets.map((m) => (
+                <li key={m.name} className="flex items-center justify-between gap-4 py-3">
+                  <span className="text-sm font-semibold">{m.name}</span>
+                  <span className="text-right text-xs text-slate-400">{m.sites}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 text-xs font-medium uppercase tracking-wide text-slate-400">Plans in USD</div>
+            <div className="mt-3 grid grid-cols-3 gap-2">
+              {heroPlans.map((p) => (
+                <div key={p.name} className="rounded-md bg-slate-900 p-3">
+                  <div className="text-[11px] text-slate-400">{p.name}</div>
+                  <div className="mt-1 text-sm font-semibold text-amber">{p.price}</div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -72,6 +106,7 @@ export default function Home() {
                 {s.value}
               </div>
               <div className="mt-1 text-xs text-slate-600 md:text-sm">{s.label}</div>
+              {s.sub && <div className="text-xs text-slate-500">{s.sub}</div>}
             </div>
           ))}
         </div>
