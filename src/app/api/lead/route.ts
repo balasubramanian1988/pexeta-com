@@ -35,11 +35,13 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true, stored: false });
   }
 
-  // Same leads table as pexeta.in; the whatsapp column holds phone or, if none, email.
-  const { error } = await supabase.from("leads").insert({
+  // pexeta.com's own table (see supabase/pexeta-com-leads.sql).
+  const { error } = await supabase.from("pexeta_com_leads").insert({
     name,
-    whatsapp: phone || email,
-    brand_url: [brandUrl, `email: ${email}`, `country: ${country}`].filter(Boolean).join(" | "),
+    email,
+    phone: phone || null,
+    country,
+    brand_url: brandUrl || null,
     revenue_band: revenueBand,
     channels: channels ?? [],
     source: "pexeta_com_audit_form",
