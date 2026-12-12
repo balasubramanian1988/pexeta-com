@@ -6,8 +6,8 @@ import { CONSENT_EVENT, readConsent } from "@/components/CookieConsent";
 // pexeta.com needs its own GA4 web stream and Clarity project.
 // Paste the IDs here once created; until then nothing is loaded.
 // Both load only after the visitor accepts analytics cookies (UK/EU GDPR and PECR).
-const GA_MEASUREMENT_ID = "";
-const CLARITY_PROJECT_ID = "";
+const GA_MEASUREMENT_ID = "G-NQM56FTTJL";
+const CLARITY_PROJECT_ID = "zrujmx4a2o";
 
 export default function Analytics() {
   const [granted, setGranted] = useState(false);
