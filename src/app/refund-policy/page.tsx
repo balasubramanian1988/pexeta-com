@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Refund & Cancellation Policy",
+  description:
+    "Pexeta's refund and cancellation policy: how retainer and revenue share fees are billed, why fees already paid are non-refundable, how to cancel, and how ad spend paid to the marketplace is handled.",
+  alternates: { canonical: "https://www.pexeta.com/refund-policy" },
   robots: { index: true, follow: true },
 };
 

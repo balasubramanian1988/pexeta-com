@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
+  description:
+    "The terms for Pexeta's Amazon account management services: what we provide, how engagements work, ad spend paid by you, no guaranteed results, limitation of liability and governing law.",
+  alternates: { canonical: "https://www.pexeta.com/terms" },
   robots: { index: true, follow: true },
 };
 

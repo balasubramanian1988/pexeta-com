@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { SERVICES } from "@/lib/services";
 import { SITE_URL } from "@/lib/site";
+import { POSTS } from "@/lib/blog";
 
-const routes = ["", "/pricing", "/case-studies", "/about", "/contact", "/privacy-policy", "/terms", "/refund-policy"];
+const routes = ["", "/pricing", "/case-studies", "/blog", "/about", "/contact", "/privacy-policy", "/terms", "/refund-policy"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: MetadataRoute.Sitemap = routes.map((route) => ({
@@ -17,5 +18,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly",
     priority: 0.9,
   }));
-  return [...pages, ...services];
+  const posts: MetadataRoute.Sitemap = POSTS.map((p) => ({
+    url: `${SITE_URL}/blog/${p.slug}`,
+    lastModified: new Date(p.dateModified),
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+  return [...pages, ...services, ...posts];
 }

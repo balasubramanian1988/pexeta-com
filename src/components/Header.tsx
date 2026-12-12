@@ -11,6 +11,7 @@ const serviceLinks = SERVICES.map((s) => ({ href: `/services/${s.slug}`, label: 
 const navLinks = [
   { href: "/pricing", label: "Pricing" },
   { href: "/case-studies", label: "Case Studies" },
+  { href: "/blog", label: "Blog" },
   { href: "/about", label: "About Us" },
 ];
 
