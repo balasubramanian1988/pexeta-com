@@ -383,9 +383,8 @@ export default function Home() {
             <h2 className="mt-2 font-heading text-3xl font-bold text-slate-950">Balasubramanian VA, Founder &amp; Director</h2>
             <p className="mt-4 leading-relaxed text-slate-600">
               Bala founded Pexeta in Chennai in December 2012. He holds an MBA in Finance from IIT Madras
-              and an engineering degree from the College of Engineering, Guindy. Before marketplaces, he
-              ran a retail distribution business across Tamil Nadu, and he brings that operator&apos;s view
-              of stock, pricing and sell-through to every account Pexeta manages.
+              and an engineering degree from the College of Engineering, Guindy. He brings an operator&apos;s
+              view of stock, pricing and sell-through to every account Pexeta manages.
             </p>
             <div className="mt-6 flex flex-wrap gap-3 text-sm">
               <a href="https://www.linkedin.com/in/balasubramanian-va/" target="_blank" rel="noopener noreferrer" className="rounded-md border border-slate-950 px-4 py-2 font-semibold text-slate-950 hover:bg-ice">

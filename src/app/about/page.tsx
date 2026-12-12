@@ -124,17 +124,11 @@ export default function AboutPage() {
           <h2 className="font-heading text-2xl font-bold text-slate-950">Led by operators, not just marketers</h2>
           <p className="mt-4 max-w-2xl text-slate-600 leading-relaxed">
             Pexeta is led by Balasubramanian VA, an entrepreneur with 13+
-            years of experience across e-commerce, retail distribution, and
-            go-to-market strategy, and an MBA from IIT Madras. Long before
-            marketplaces were central to how Indian brands grew, he was
-            already building distribution — as Managing Director of Arivar
-            Retail, he ran a business with annual sales of about US$950,000 representing Usha
-            International, Singer India, TTK Prestige, Butterfly
-            Gandhimathi, and Jio Infocom across Tamil Nadu, with a
-            consistent 20% year-on-year growth. That same operator&apos;s
-            eye for distribution and sell-through now shapes how Pexeta runs
-            marketplace accounts, from go-to-market planning and listing
-            strategy to performance marketing for D2C brands and SMEs.
+            years of experience across e-commerce and go-to-market strategy,
+            and an MBA from IIT Madras. His operator&apos;s eye for stock,
+            pricing and sell-through shapes how Pexeta runs marketplace
+            accounts, from go-to-market planning and listing strategy to
+            performance marketing for D2C brands and SMEs.
           </p>
           <p className="mt-4 max-w-2xl text-slate-600 leading-relaxed">
             That founder-level operating experience is paired with over a
