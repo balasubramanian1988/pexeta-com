@@ -45,27 +45,24 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    slug: "amazon-uk-eu",
-    name: "Amazon UK & EU",
-    short: "Amazon.co.uk and European marketplaces",
-    metaTitle: "Amazon UK & EU Account Management Agency",
+    slug: "amazon-uk",
+    name: "Amazon UK",
+    short: "Amazon.co.uk",
+    metaTitle: "Amazon UK Account Management Agency",
     metaDescription:
-      "Account management, PPC and listings for Amazon.co.uk and EU marketplaces (Germany, France, Italy, Spain). USD pricing, from Pexeta.",
-    hero: "Run Amazon UK and Europe from one team.",
+      "Account management, PPC and listings for brands selling on Amazon.co.uk. USD pricing, from Pexeta.",
+    hero: "Grow on Amazon UK with one dedicated team.",
     intro:
-      "We manage Amazon.co.uk and the EU marketplaces (Amazon.de, .fr, .it and .es) in one plan: listings for each marketplace, ads for each country, and one report across them.",
-    marketplaces: ["Amazon.co.uk", "Amazon.de", "Amazon.fr", "Amazon.it", "Amazon.es"],
-    whatWeDo: [
-      ...CORE,
-      { title: "Marketplace expansion", text: "Listing your products in more EU marketplaces from the same Seller Central account, with listings in each marketplace's language." },
-    ],
+      "We manage your Amazon.co.uk account end to end: listings, Amazon Ads, FBA stock and account health, with a weekly report.",
+    marketplaces: ["Amazon.co.uk"],
+    whatWeDo: [...CORE],
     whoFor: [
       "UK brands growing on Amazon.co.uk",
-      "Brands expanding from the UK into EU marketplaces, or the other way",
-      "Indian exporters selling into the UK and Europe",
+      "US and UAE sellers adding the UK as their next marketplace",
+      "Indian exporters selling into the UK",
     ],
     faqs: [
-      { q: "Can you handle several EU marketplaces?", a: "Yes. Our Multi-marketplace plan covers two to three marketplaces; more can be added on request." },
+      { q: "Do you manage Amazon's European marketplaces too?", a: "No. In Europe we manage Amazon.co.uk only." },
       { q: "Do you handle VAT registration?", a: "No. VAT registration and filing are done by your tax adviser. We work with the details they provide." },
     ],
   },
@@ -103,7 +100,7 @@ export const SERVICES: Service[] = [
     hero: "Take your Indian brand to Amazon customers abroad.",
     intro:
       "Amazon Global Selling lets Indian businesses sell on Amazon's international marketplaces. We help you pick the right marketplace, set up the account, list your products and run the account after launch.",
-    marketplaces: ["Amazon.com", "Amazon.co.uk", "Amazon.ae", "Amazon EU marketplaces"],
+    marketplaces: ["Amazon.com", "Amazon.co.uk", "Amazon.ae"],
     whatWeDo: [
       { title: "Marketplace selection", text: "Using Amazon's own research tools to check demand for your products before you commit stock." },
       { title: "Account setup", text: "Seller account registration, brand registry and the documents each marketplace asks for." },

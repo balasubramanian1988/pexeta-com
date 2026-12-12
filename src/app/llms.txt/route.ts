@@ -8,7 +8,7 @@ export function GET() {
   const lines: string[] = [
     "# Pexeta (pexeta.com)",
     "",
-    "> Pexeta is an Amazon growth agency based in Chennai, India, founded in December 2012. pexeta.com serves sellers on Amazon US, UK, EU and UAE and on Noon, and Indian brands selling abroad through Amazon Global Selling. It retains 40+ brands, with about US$500K (₹5 crore+) of monthly revenue and US$110K (₹1.1 crore+) of monthly ad spend under management. Prices are in US dollars.",
+    "> Pexeta is an Amazon growth agency based in Chennai, India, founded in December 2012. pexeta.com serves sellers on Amazon US, UK and UAE and on Noon, and Indian brands selling abroad through Amazon Global Selling. It retains 40+ brands, with about US$500,000+ of monthly revenue and US$110,000+ of monthly ad spend under management. Prices are in US dollars.",
     "",
     `Founder: Balasubramanian VA (MBA, IIT Madras). Office: ${ADDRESS}. Phone and WhatsApp: ${PHONE_DISPLAY}. Email: ${CONTACT_EMAIL}.`,
     "",

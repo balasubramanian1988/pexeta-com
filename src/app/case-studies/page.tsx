@@ -11,7 +11,7 @@ const studies = [
   {
     category: "Beauty & Personal Care",
     channel: "Amazon.in (India)",
-    headline: "₹3L to ₹22L (about $3,200 to $23,000) monthly revenue in 120 days",
+    headline: "$3,200 to $23,000 monthly revenue in 120 days",
     metrics: [
       { label: "Revenue growth", value: "7.3x" },
       { label: "ROAS", value: "4.2x" },
@@ -25,7 +25,7 @@ const studies = [
     channel: "Amazon.in (India)",
     headline: "TACoS cut from 28% to 14% while revenue doubled",
     metrics: [
-      { label: "Revenue", value: "₹35L/mo (about $37,000)" },
+      { label: "Revenue", value: "$37,000/mo" },
       { label: "TACoS", value: "28% → 14%" },
       { label: "Result", value: "2x growth" },
     ],
@@ -35,9 +35,9 @@ const studies = [
   {
     category: "Apparel",
     channel: "Myntra & Amazon.in (India)",
-    headline: "₹40L+ (about $42,000) combined GMV from an omnichannel rollout",
+    headline: "$42,000+ combined GMV from an omnichannel rollout",
     metrics: [
-      { label: "Combined GMV", value: "₹40L+" },
+      { label: "Combined GMV", value: "$42,000+" },
       { label: "Channels", value: "2" },
       { label: "Approach", value: "Omnichannel" },
     ],
@@ -53,8 +53,8 @@ export default function CaseStudiesPage() {
         <div className="container-px mx-auto max-w-4xl">
           <h1 className="font-heading text-4xl font-extrabold text-slate-950">Case studies</h1>
           <p className="mt-4 max-w-2xl text-lg text-slate-600">
-            These results come from brands we manage on Amazon India (Amazon.in). Rupee figures are
-            shown with approximate US dollar values (at about ₹95 per US$). As we deliver results on
+            These results come from brands we manage on Amazon India (Amazon.in). Figures are
+            converted from Indian rupees to US dollars at about ₹95 per US$ and rounded. As we deliver results on
             Amazon&apos;s global marketplaces, we&apos;ll add them here.
           </p>
         </div>

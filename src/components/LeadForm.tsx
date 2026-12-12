@@ -7,7 +7,6 @@ const revenueBands = ["Not selling yet", "Under $10K", "$10K â€“ $50K", "$50K â€
 const marketplaces = [
   "Amazon.com",
   "Amazon.co.uk",
-  "Amazon EU marketplaces",
   "Amazon.ae",
   "noon.com",
   "Amazon.in",

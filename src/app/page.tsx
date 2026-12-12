@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight, ArrowUpRight, BarChart3, Boxes, CalendarCheck, ClipboardList, FileText, Globe2,
@@ -7,16 +8,16 @@ import LeadForm from "@/components/LeadForm";
 import { SERVICES } from "@/lib/services";
 import { STATS, SITE_URL } from "@/lib/site";
 
-const stats = [
+const stats: { value: string; label: string; sub?: string }[] = [
   { value: STATS.brands, label: "Brands on retainer" },
-  { value: STATS.revenueUsd, label: "Monthly revenue managed", sub: STATS.revenueInr },
-  { value: STATS.adSpendUsd, label: "Monthly ad spend managed", sub: STATS.adSpendInr },
+  { value: STATS.revenueUsd, label: "Monthly revenue managed" },
+  { value: STATS.adSpendUsd, label: "Monthly ad spend managed" },
   { value: STATS.founded, label: "Working with sellers since" },
 ];
 
 const heroMarkets = [
   { name: "Amazon US", sites: "Amazon.com" },
-  { name: "Amazon UK & EU", sites: ".co.uk · .de · .fr · .it · .es" },
+  { name: "Amazon UK", sites: "Amazon.co.uk" },
   { name: "Amazon UAE & Noon", sites: "Amazon.ae · noon.com" },
   { name: "Global Selling", sites: "Indian brands going abroad" },
 ];
@@ -30,10 +31,6 @@ const heroPlans = [
 const marketplaceStrip = [
   { flag: "🇺🇸", name: "Amazon.com" },
   { flag: "🇬🇧", name: "Amazon.co.uk" },
-  { flag: "🇩🇪", name: "Amazon.de" },
-  { flag: "🇫🇷", name: "Amazon.fr" },
-  { flag: "🇮🇹", name: "Amazon.it" },
-  { flag: "🇪🇸", name: "Amazon.es" },
   { flag: "🇦🇪", name: "Amazon.ae" },
   { flag: "🇦🇪", name: "noon.com" },
   { flag: "🇮🇳", name: "Amazon.in" },
@@ -64,15 +61,15 @@ const models = [
 
 // Amazon.in results from /case-studies (Indian accounts we manage).
 const results = [
-  { category: "Beauty & Personal Care", label: "Monthly revenue", before: "₹3L", after: "₹22L", beforePct: 14, afterPct: 100, note: "7.3x in 120 days" },
+  { category: "Beauty & Personal Care", label: "Monthly revenue", before: "$3,200", after: "$23,000", beforePct: 14, afterPct: 100, note: "7.3x in 120 days" },
   { category: "Home & Kitchen", label: "TACoS (lower is better)", before: "28%", after: "14%", beforePct: 100, afterPct: 50, note: "while revenue doubled", lowerIsBetter: true },
-  { category: "Apparel", label: "Combined GMV, Myntra + Amazon.in", before: "", after: "₹40L+", beforePct: 0, afterPct: 100, note: "omnichannel rollout" },
+  { category: "Apparel", label: "Combined GMV, Myntra + Amazon.in", before: "", after: "$42,000+", beforePct: 0, afterPct: 100, note: "omnichannel rollout" },
 ];
 
 const compare = [
   { row: "Cost", pexeta: "One fee in USD, from 10% of ad spend or $1,500/month", inhouse: "Salary, benefits, tools and hiring time", freelancer: "Hourly or per task; varies widely" },
   { row: "What's covered", pexeta: "Ads, listings, inventory, account health and reporting", inhouse: "Depends on the person hired", freelancer: "Usually one skill, such as PPC" },
-  { row: "Marketplaces", pexeta: "US, UK/EU, UAE, Noon and India, one team", inhouse: "Usually one", freelancer: "Usually one" },
+  { row: "Marketplaces", pexeta: "US, UK, UAE, Noon and India, one team", inhouse: "Usually one", freelancer: "Usually one" },
   { row: "Cover for leave or exits", pexeta: "A team, so work continues", inhouse: "Gap until you re-hire", freelancer: "Gap until you replace them" },
   { row: "Results-linked pricing", pexeta: "Yes, outcome-based option", inhouse: "Only through bonuses", freelancer: "Rarely" },
 ];
@@ -81,7 +78,7 @@ const faqs = [
   { q: "Is ad spend included in your fee?", a: "No. Ad spend is paid by you directly to Amazon or Noon from your own ad account, so you keep full control and visibility. Our fee covers management only." },
   { q: "Is there a minimum contract?", a: "Monthly plans have a 3-month minimum, then continue month to month with 30 days' notice. Outcome-based plans have a 6-month minimum, because results need time to be measured fairly." },
   { q: "How does outcome-based pricing work?", a: "You pay a lower monthly base fee, and the rest of our fee only when results we agree on at the start are delivered, such as sales above a baseline or a TACoS target. The outcomes, how they are measured and the fee for each are written into the agreement before work begins." },
-  { q: "Which marketplaces do you manage?", a: "Amazon US, Amazon UK and the EU marketplaces (Germany, France, Italy, Spain), Amazon UAE and Noon, and Amazon India. We also help Indian brands start selling abroad through Amazon Global Selling." },
+  { q: "Which marketplaces do you manage?", a: "Amazon US, Amazon UK, Amazon UAE and Noon, and Amazon India. We also help Indian brands start selling abroad through Amazon Global Selling." },
   { q: "What will I see each week?", a: "A weekly report covering sales, ad spend, ACoS, TACoS and stock across every marketplace we manage for you." },
   { q: "Which currency will I be invoiced in?", a: "International clients are invoiced in US dollars. Indian businesses are quoted and invoiced in Indian rupees." },
   { q: "Can I change my pricing model later?", a: "Yes. Many brands start on a retainer and move to revenue share or outcome-based pricing once there is a baseline to measure against." },
@@ -136,10 +133,10 @@ export default function Home() {
       <section className="relative overflow-hidden border-b border-border bg-white">
         <div className="pointer-events-none absolute -right-40 -top-40 h-[28rem] w-[28rem] rounded-full bg-blue/10 blur-3xl" aria-hidden />
         <div className="pointer-events-none absolute -bottom-48 -left-32 h-[24rem] w-[24rem] rounded-full bg-amber/10 blur-3xl" aria-hidden />
-        <div className="container-px relative mx-auto grid max-w-6xl items-center gap-12 py-16 md:grid-cols-[1.15fr_1fr] md:py-24">
-          <div className="animate-[fadeUp_0.6s_ease-out]">
+        <div className="container-px relative mx-auto grid max-w-6xl items-start gap-10 pb-16 pt-10 md:grid-cols-[1.15fr_1fr] md:gap-12 md:pb-20 md:pt-14">
+          <div className="animate-[fadeUp_0.6s_ease-out] md:pt-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-border bg-ice px-3 py-1 text-xs font-medium text-slate-700">
-              <Globe2 size={14} /> Amazon US · UK · EU · UAE · Noon
+              <Globe2 size={14} /> Amazon US · UK · UAE · Noon
             </div>
             <h1 className="mt-5 font-heading text-4xl font-extrabold leading-[1.08] text-slate-950 md:text-5xl">
               Amazon growth for brands selling across the world.
@@ -367,6 +364,37 @@ export default function Home() {
                 ))}
               </tbody>
             </table>
+          </div>
+        </div>
+      </section>
+
+      {/* FOUNDER */}
+      <section className="border-b border-border bg-white py-20">
+        <div className="container-px mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-[280px_1fr] md:gap-14">
+          <Image
+            src="/founder-bala.jpg"
+            alt="Balasubramanian VA, founder of Pexeta, speaking at a panel discussion"
+            width={600}
+            height={600}
+            className="mx-auto w-56 rounded-2xl object-cover shadow-lg md:w-full"
+          />
+          <div>
+            <div className="text-xs font-semibold uppercase tracking-wide text-blue">Who runs Pexeta</div>
+            <h2 className="mt-2 font-heading text-3xl font-bold text-slate-950">Balasubramanian VA, Founder &amp; Director</h2>
+            <p className="mt-4 leading-relaxed text-slate-600">
+              Bala founded Pexeta in Chennai in December 2012. He holds an MBA in Finance from IIT Madras
+              and an engineering degree from the College of Engineering, Guindy. Before marketplaces, he
+              ran a retail distribution business across Tamil Nadu, and he brings that operator&apos;s view
+              of stock, pricing and sell-through to every account Pexeta manages.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3 text-sm">
+              <a href="https://www.linkedin.com/in/balasubramanian-va/" target="_blank" rel="noopener noreferrer" className="rounded-md border border-slate-950 px-4 py-2 font-semibold text-slate-950 hover:bg-ice">
+                LinkedIn profile
+              </a>
+              <Link href="/about" className="rounded-md px-4 py-2 font-semibold text-slate-950 underline underline-offset-4">
+                About Pexeta
+              </Link>
+            </div>
           </div>
         </div>
       </section>

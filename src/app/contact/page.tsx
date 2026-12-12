@@ -5,7 +5,7 @@ import PhoneLink from "@/components/PhoneLink";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Contact Pexeta for a free Amazon account audit and a growth plan, for sellers on Amazon US, UK, EU, UAE and Noon.",
+  description: "Contact Pexeta for a free Amazon account audit and a growth plan, for sellers on Amazon US, UK, UAE and Noon.",
   alternates: { canonical: "https://www.pexeta.com/contact" },
 };
 

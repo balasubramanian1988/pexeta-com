@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [{ source: "/services/amazon-uk-eu", destination: "/services/amazon-uk", permanent: true }];
+  },
 };
 
 export default nextConfig;

@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <div className="font-heading text-lg font-bold text-white">Pexeta</div>
             <p className="mt-3 max-w-xs text-sm leading-relaxed">
-              Amazon growth agency for brands selling in the US, UK, EU and UAE, and for Indian
+              Amazon growth agency for brands selling in the US, UK and UAE, and for Indian
               exporters going global.
             </p>
             <p className="mt-3 text-sm">

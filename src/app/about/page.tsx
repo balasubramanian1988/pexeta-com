@@ -1,24 +1,25 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Pexeta is an Amazon growth agency based in Chennai, India, founded in December 2012. We manage 40+ brands and help sellers on Amazon US, UK, EU, UAE and Noon.",
+    "Pexeta is an Amazon growth agency based in Chennai, India, founded in December 2012. We manage 40+ brands and help sellers on Amazon US, UK, UAE and Noon.",
   alternates: { canonical: "https://www.pexeta.com/about" },
 };
 
 const milestones = [
   { label: "Brands retained", value: "40+" },
-  { label: "Revenue managed / month", value: "US$500K+ (₹5 Cr+)" },
-  { label: "Ad spend managed / month", value: "US$110K+ (₹1.1 Cr+)" },
+  { label: "Revenue managed / month", value: "US$500K+" },
+  { label: "Ad spend managed / month", value: "US$110K+" },
 ];
 
 const FACTS: [string, string][] = [
   ["Founded", "December 2012"],
   ["Based in", "Chennai, Tamil Nadu"],
   ["What we do", "Amazon account management and advertising"],
-  ["Global marketplaces", "Amazon.com, Amazon.co.uk, Amazon EU, Amazon.ae, noon.com"],
+  ["Global marketplaces", "Amazon.com, Amazon.co.uk, Amazon.ae, noon.com"],
   ["In India", "Amazon.in, Flipkart, Myntra, FirstCry and quick commerce (see pexeta.in)"],
   ["Founder", "Balasubramanian VA (MBA, IIT Madras)"],
   ["Google rating", "5.0 from 16 reviews (November 2026)"],
@@ -33,10 +34,10 @@ const SERVICES = [
 ];
 
 const FAQS = [
-  { q: "What does Pexeta do?", a: "Pexeta is an Amazon growth agency. We manage brands' Seller Central accounts and advertising on Amazon US, UK, EU and UAE and on Noon, and help Indian brands sell abroad through Amazon Global Selling." },
+  { q: "What does Pexeta do?", a: "Pexeta is an Amazon growth agency. We manage brands' Seller Central accounts and advertising on Amazon US, UK and UAE and on Noon, and help Indian brands sell abroad through Amazon Global Selling." },
   { q: "Where is Pexeta based?", a: "Our office is at No. 1, Kaspapuram Main Road, Kaspapuram, Chennai 600126. We work with sellers in India and abroad, with calls scheduled in your business hours." },
   { q: "When was Pexeta founded?", a: "Pexeta was founded in December 2012 by Balasubramanian VA." },
-  { q: "How many brands does Pexeta manage?", a: "We retain 40+ brands, with more than ₹5 crore (about US$500K) of monthly revenue and more than ₹1.1 crore (about US$110K) of monthly ad spend under management." },
+  { q: "How many brands does Pexeta manage?", a: "We retain 40+ brands, with more than US$500,000 of monthly revenue and more than US$110,000 of monthly ad spend under management." },
   { q: "How do I contact Pexeta?", a: "Call or WhatsApp +91 87545 79898, email bala@pexeta.in, or use the form on our contact page." },
 ];
 
@@ -48,7 +49,7 @@ const schema = {
       "@id": "https://www.pexeta.com/#organization",
       name: "Pexeta",
       url: "https://www.pexeta.com",
-      description: "Amazon growth agency for sellers on Amazon US, UK, EU, UAE and Noon.",
+      description: "Amazon growth agency for sellers on Amazon US, UK, UAE and Noon.",
       foundingDate: "2012-12",
       founder: { "@type": "Person", name: "Balasubramanian VA" },
       telephone: "+91-8754579898",
@@ -87,7 +88,7 @@ export default function AboutPage() {
           <p className="mt-4 max-w-2xl text-lg text-slate-600">
             We started as an Amazon-focused consultancy in Chennai in 2012.
             Today we manage 40+ brands, and help sellers grow on Amazon&apos;s
-            marketplaces in the US, UK, Europe and the UAE, and on Noon.
+            marketplaces in the US, the UK and the UAE, and on Noon.
           </p>
         </div>
       </section>
@@ -119,6 +120,7 @@ export default function AboutPage() {
 
       <section className="border-t border-border bg-ice py-16">
         <div className="container-px mx-auto max-w-4xl">
+          <Image src="/founder-bala.jpg" alt="Balasubramanian VA, founder of Pexeta" width={600} height={600} className="mb-6 w-40 rounded-2xl object-cover shadow-md" />
           <h2 className="font-heading text-2xl font-bold text-slate-950">Led by operators, not just marketers</h2>
           <p className="mt-4 max-w-2xl text-slate-600 leading-relaxed">
             Pexeta is led by Balasubramanian VA, an entrepreneur with 13+
@@ -126,7 +128,7 @@ export default function AboutPage() {
             go-to-market strategy, and an MBA from IIT Madras. Long before
             marketplaces were central to how Indian brands grew, he was
             already building distribution — as Managing Director of Arivar
-            Retail, he ran a ₹9 Cr+ annual business representing Usha
+            Retail, he ran a business with annual sales of about US$950,000 representing Usha
             International, Singer India, TTK Prestige, Butterfly
             Gandhimathi, and Jio Infocom across Tamil Nadu, with a
             consistent 20% year-on-year growth. That same operator&apos;s
@@ -154,7 +156,7 @@ export default function AboutPage() {
           </ul>
           <p className="mt-6 text-slate-600">
             See our <Link href="/services/amazon-us" className="font-semibold text-slate-950 underline">Amazon US</Link>,{" "}
-            <Link href="/services/amazon-uk-eu" className="font-semibold text-slate-950 underline">UK &amp; EU</Link>,{" "}
+            <Link href="/services/amazon-uk" className="font-semibold text-slate-950 underline">UK</Link>,{" "}
             <Link href="/services/amazon-uae-noon" className="font-semibold text-slate-950 underline">UAE &amp; Noon</Link> and{" "}
             <Link href="/services/global-selling-india" className="font-semibold text-slate-950 underline">Global Selling</Link> pages.
           </p>

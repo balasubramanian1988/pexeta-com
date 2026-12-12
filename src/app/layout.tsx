@@ -20,7 +20,7 @@ const inter = Inter({
 });
 
 const DESCRIPTION =
-  "Amazon account management and advertising for brands selling on Amazon US, UK, EU, UAE and Noon. Pexeta manages 40+ brands and US$500K+ of monthly revenue.";
+  "Amazon account management and advertising for brands selling on Amazon US, UK, UAE and Noon. Pexeta manages 40+ brands and US$500K+ of monthly revenue.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
