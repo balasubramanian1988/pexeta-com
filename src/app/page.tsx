@@ -147,7 +147,7 @@ export default function Home() {
               when you want our fee tied to results.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact" className="rounded-md bg-amber px-6 py-3.5 text-sm font-semibold text-slate-950 hover:bg-amber-dark hover:text-white">
+              <Link href="/book" className="rounded-md bg-amber px-6 py-3.5 text-sm font-semibold text-slate-950 hover:bg-amber-dark hover:text-white">
                 Book a Free Strategy Call
               </Link>
               <Link href="#audit" className="rounded-md border border-slate-950 px-6 py-3.5 text-sm font-semibold text-slate-950 hover:bg-ice">

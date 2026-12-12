@@ -86,7 +86,7 @@ export default function CaseStudiesPage() {
       <section className="border-t border-border bg-ice py-16 text-center">
         <div className="container-px mx-auto max-w-2xl">
           <h2 className="font-heading text-2xl font-bold text-slate-950">Want results like this for your brand?</h2>
-          <Link href="/contact" className="mt-6 inline-block rounded-md bg-amber px-6 py-3.5 text-sm font-semibold text-slate-950 hover:bg-amber-dark hover:text-white">
+          <Link href="/book" className="mt-6 inline-block rounded-md bg-amber px-6 py-3.5 text-sm font-semibold text-slate-950 hover:bg-amber-dark hover:text-white">
             Book a Free Strategy Call
           </Link>
         </div>

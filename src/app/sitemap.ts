@@ -3,7 +3,7 @@ import { SERVICES } from "@/lib/services";
 import { SITE_URL } from "@/lib/site";
 import { POSTS } from "@/lib/blog";
 
-const routes = ["", "/pricing", "/case-studies", "/blog", "/about", "/contact", "/privacy-policy", "/terms", "/refund-policy"];
+const routes = ["", "/pricing", "/case-studies", "/blog", "/about", "/contact", "/book", "/privacy-policy", "/terms", "/refund-policy"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: MetadataRoute.Sitemap = routes.map((route) => ({

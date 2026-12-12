@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import LeadForm from "@/components/LeadForm";
 import PhoneLink from "@/components/PhoneLink";
@@ -18,6 +19,13 @@ export default function ContactPage() {
           <p className="mt-4 text-slate-600">
             Tell us about your brand and current channels — we&apos;ll email you
             within one business day to set up a call in your time zone.
+          </p>
+          <p className="mt-3 text-slate-600">
+            Prefer to pick a time yourself?{" "}
+            <Link href="/book" className="font-semibold text-slate-950 underline">
+              Book a free strategy call
+            </Link>
+            .
           </p>
 
           <div className="mt-8 space-y-4 text-sm">
