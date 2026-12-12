@@ -25,6 +25,29 @@ export async function sendEmail(subject: string, html: string, replyTo?: string)
   }
 }
 
+// Email to a website visitor (e.g. an enquiry confirmation). Replies go to CONTACT_EMAIL.
+export async function sendToCustomer(to: string, subject: string, html: string, text: string) {
+  const key = process.env.RESEND_API_KEY;
+  if (!key) return console.warn(`[notify] RESEND_API_KEY not set; skipped customer email "${subject}"`);
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from: process.env.EMAIL_FROM || "Pexeta Website <ops@pexeta.in>",
+        to: [to],
+        subject,
+        html,
+        text,
+        reply_to: "bala@pexeta.in",
+      }),
+    });
+    if (!res.ok) console.error("[notify] Customer email failed:", res.status, await res.text());
+  } catch (err) {
+    console.error("[notify] Customer email failed:", err);
+  }
+}
+
 export async function sendChat(text: string) {
   const url = process.env.GOOGLE_CHAT_WEBHOOK_URL;
   if (!url) return console.warn("[notify] GOOGLE_CHAT_WEBHOOK_URL not set; skipped chat alert");
