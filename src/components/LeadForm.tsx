@@ -10,6 +10,7 @@ const marketplaces = [
   "Amazon.ae",
   "noon.com",
   "Amazon.in",
+  "Shopify",
   "Other",
 ];
 

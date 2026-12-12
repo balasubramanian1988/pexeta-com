@@ -9,6 +9,7 @@ import { SERVICES } from "@/lib/services";
 const serviceLinks = SERVICES.map((s) => ({ href: `/services/${s.slug}`, label: s.name, sub: s.short }));
 
 const navLinks = [
+  { href: "/shopify", label: "Shopify" },
   { href: "/pricing", label: "Pricing" },
   { href: "/case-studies", label: "Case Studies" },
   { href: "/blog", label: "Blog" },

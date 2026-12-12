@@ -29,6 +29,7 @@ export default function Footer() {
                   <Link href={`/services/${s.slug}`} className="hover:text-white">{s.name}</Link>
                 </li>
               ))}
+              <li><Link href="/shopify" className="hover:text-white">Shopify stores</Link></li>
             </ul>
           </div>
 
