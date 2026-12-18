@@ -6,8 +6,9 @@ import { amazonUsFbaFees20262027 } from "./amazon-us-fba-fees-2026-2027";
 import { noonVsAmazonAe } from "./noon-vs-amazon-ae-uae-sellers";
 import { startAmazonGlobalSellingFromIndia } from "./start-amazon-global-selling-from-india";
 import { amazonUkSellingFees2026 } from "./amazon-uk-selling-fees-2026";
+import { sponsoredProductsBiddingStrategies } from "./sponsored-products-bidding-strategies";
 
-const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026];
+const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies];
 
 export const POSTS: BlogPost[] = [...ALL].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
 export const POST_MAP: Record<string, BlogPost> = Object.fromEntries(ALL.map((p) => [p.slug, p]));
