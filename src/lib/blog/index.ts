@@ -8,8 +8,9 @@ import { startAmazonGlobalSellingFromIndia } from "./start-amazon-global-selling
 import { amazonUkSellingFees2026 } from "./amazon-uk-selling-fees-2026";
 import { sponsoredProductsBiddingStrategies } from "./sponsored-products-bidding-strategies";
 import { uaeVatAmazonAeNoonSellers } from "./uae-vat-amazon-ae-noon-sellers";
+import { amazonBrandRegistryUsTrademark } from "./amazon-brand-registry-us-trademark";
 
-const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers];
+const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers, amazonBrandRegistryUsTrademark];
 
 export const POSTS: BlogPost[] = [...ALL].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
 export const POST_MAP: Record<string, BlogPost> = Object.fromEntries(ALL.map((p) => [p.slug, p]));
