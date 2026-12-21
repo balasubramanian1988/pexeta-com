@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -7,6 +8,11 @@ import {
 import LeadForm from "@/components/LeadForm";
 import { SERVICES } from "@/lib/services";
 import { STATS, SITE_URL } from "@/lib/site";
+import { POSTS } from "@/lib/blog";
+
+export const metadata: Metadata = {
+  alternates: { canonical: SITE_URL },
+};
 
 const stats: { value: string; label: string; sub?: string }[] = [
   { value: STATS.brands, label: "Brands on retainer" },
@@ -395,6 +401,25 @@ export default function Home() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* LATEST GUIDES */}
+      <section className="border-b border-border bg-ice py-20">
+        <div className="container-px mx-auto max-w-5xl">
+          <h2 className="font-heading text-3xl font-bold text-slate-950">Latest guides for sellers</h2>
+          <p className="mt-3 text-slate-600">Fees, tax, compliance and ads, explained for Amazon US, UK, UAE and Noon sellers.</p>
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {POSTS.slice(0, 6).map((p) => (
+              <Link key={p.slug} href={`/blog/${p.slug}`} className="rounded-xl border border-border bg-white p-5 transition hover:border-blue">
+                <div className="text-xs font-semibold uppercase tracking-wide text-blue">{p.category}</div>
+                <div className="mt-2 font-heading text-base font-semibold text-slate-950">{p.title}</div>
+              </Link>
+            ))}
+          </div>
+          <Link href="/blog" className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-blue">
+            All guides <ArrowRight size={16} />
+          </Link>
         </div>
       </section>
 

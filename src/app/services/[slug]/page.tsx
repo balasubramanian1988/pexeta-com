@@ -5,6 +5,14 @@ import { Check } from "lucide-react";
 import LeadForm from "@/components/LeadForm";
 import { SERVICES, serviceBySlug } from "@/lib/services";
 import { SITE_URL } from "@/lib/site";
+import { POSTS } from "@/lib/blog";
+
+const GUIDE_CATEGORIES: Record<string, string[]> = {
+  "amazon-us": ["Amazon US", "Amazon Ads"],
+  "amazon-uk": ["Amazon UK", "Amazon Ads"],
+  "amazon-uae-noon": ["Amazon UAE & Noon"],
+  "global-selling-india": ["Global Selling", "Amazon US", "Amazon UK", "Amazon UAE & Noon"],
+};
 
 export function generateStaticParams() {
   return SERVICES.map((s) => ({ slug: s.slug }));
@@ -31,6 +39,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "@type": "FAQPage",
     mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
+
+  const cats = GUIDE_CATEGORIES[s.slug] ?? [];
+  const guides = POSTS.filter((p) => cats.includes(p.category)).slice(0, 6);
 
   return (
     <>
@@ -102,6 +113,22 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </dl>
         </div>
       </section>
+
+      {guides.length > 0 && (
+        <section className="border-t border-border bg-ice py-16">
+          <div className="container-px mx-auto max-w-3xl">
+            <h2 className="font-heading text-2xl font-bold text-slate-950">Guides for this market</h2>
+            <ul className="mt-6 space-y-3">
+              {guides.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/blog/${p.slug}`} className="font-semibold text-blue hover:underline">{p.title}</Link>
+                  <p className="mt-1 text-sm text-slate-600">{p.excerpt}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="border-t border-border bg-white py-16">
         <div className="container-px mx-auto grid max-w-5xl gap-10 md:grid-cols-2 md:gap-16">
