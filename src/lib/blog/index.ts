@@ -13,8 +13,9 @@ import { indianExportBenefitsRodtepDakGharNiryatKendra } from "./indian-export-b
 import { ukcaVsCeMarkingAmazonUk } from "./ukca-vs-ce-marking-amazon-uk";
 import { usProductComplianceCpscProp65Amazon } from "./us-product-compliance-cpsc-prop-65-amazon";
 import { sponsoredBrandsVideoAmazonGuide } from "./sponsored-brands-video-amazon-guide";
+import { shipFbaInventoryIndiaToUs } from "./ship-fba-inventory-india-to-us";
 
-const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers, amazonBrandRegistryUsTrademark, indianExportBenefitsRodtepDakGharNiryatKendra, ukcaVsCeMarkingAmazonUk, usProductComplianceCpscProp65Amazon, sponsoredBrandsVideoAmazonGuide];
+const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers, amazonBrandRegistryUsTrademark, indianExportBenefitsRodtepDakGharNiryatKendra, ukcaVsCeMarkingAmazonUk, usProductComplianceCpscProp65Amazon, sponsoredBrandsVideoAmazonGuide, shipFbaInventoryIndiaToUs];
 
 export const POSTS: BlogPost[] = [...ALL].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
 export const POST_MAP: Record<string, BlogPost> = Object.fromEntries(ALL.map((p) => [p.slug, p]));

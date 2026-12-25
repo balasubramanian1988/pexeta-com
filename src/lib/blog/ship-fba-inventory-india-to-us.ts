@@ -1,0 +1,97 @@
+import type { BlogPost } from "./types";
+
+export const shipFbaInventoryIndiaToUs: BlogPost = {
+  slug: "ship-fba-inventory-india-to-us",
+  title: "Shipping FBA Inventory from India to the US: Importer of Record, SEND, Cartons and Duties",
+  titleTag: "How to Ship FBA Inventory from India to Amazon US (2026): IOR, Amazon SEND, Box Limits, Customs",
+  metaDescription:
+    "A step-by-step guide for Indian exporters sending stock to Amazon FBA in the US: who acts as importer of record, Amazon Global Selling SEND vs your own forwarder, LUT and shipping bills, FBA carton limits, labels, ocean filings and checking US duty rates.",
+  excerpt:
+    "Amazon won't be your importer of record, and your cartons must meet FBA's size and weight limits before they leave India. Here's the full process for getting stock from India into a US fulfillment center.",
+  category: "Global Selling",
+  author: "Pexeta Team",
+  datePublished: "2026-12-25",
+  dateModified: "2026-12-25",
+  readMinutes: 7,
+  keywords: [
+    "ship fba inventory from india to us",
+    "amazon global selling send",
+    "importer of record amazon fba us",
+    "fba box size limit us",
+    "amazon fba india to usa shipping",
+    "lut export amazon global selling",
+  ],
+  verifyNote:
+    "Day 12 of the 15-day plan (25 Dec 2026). Amazon not IOR/exporter of record; non-resident IOR needs CBP Form 5106; AGL can file 5106 for you (Seller Central US help G201468520, 200280280, ASFW4BD897LNTNN). SEND: India to US/UK/Germany FCs; SEND Ocean FCL with Maersk; $200 credit if used within 90 days of listing (sell.amazon.in SEND, FBA perfect-launch pages). LUT annually on GST portal, else IGST upfront and refund (sell.amazon.in how-it-works). Box limits: 25 in any side / 50 lb, up to 65 lb with Team Lift label (G200141510); FBA max length 36 in from 20 Jun 2025 (Seller Forums announcement). ISF at least 24 h before loading (Seller Labs, reported). US tariffs: 14 Dec 2026 interim deal 'substantially concluded', 17% proposed on eligible goods, final rate not set (Business Today, Goodreturns 15 Dec 2026) - we tell readers to check the current rate, no number promised.",
+  body: [
+    { kind: "p", text: "Once your listings are live on Amazon.com (see [how to start Amazon Global Selling from India](/blog/start-amazon-global-selling-from-india)), the next job is getting stock into a US fulfillment center. This is where most first shipments run into trouble: the wrong importer on the paperwork, cartons that are too big, or missing labels." },
+    { kind: "quote", text: "**In short:** You (or someone you appoint) must be the **importer of record**; Amazon won't be. Choose between **Amazon Global Selling SEND** and your own **freight forwarder**. File your **LUT** in India, pack to **FBA's carton limits**, label every unit and box, and check the **current US duty** on your product's HTS code before you price it." },
+    { kind: "h2", text: "Step 1: Sort out the importer of record" },
+    { kind: "p", text: "The importer of record (IOR) is responsible for the US customs entry, documents and duties. Amazon is clear on this:" },
+    { kind: "ul", items: [
+      "**Amazon, including its fulfillment centers, will not act as IOR** for any FBA shipment. You can't show Amazon as the importer or declarant on customs papers.",
+      "Amazon can appear as the **ultimate consignee**, but only with \"in care of FBA\" before the Amazon entity's name.",
+      "The IOR can be a US or **non-resident (foreign)** entity. A non-resident IOR, such as your Indian company, must file **CBP Form 5106** to get an importer number.",
+      "Amazon also won't act as **exporter of record**; that is usually you, the shipper in India.",
+    ] },
+    { kind: "p", text: "Many Indian sellers use their customs broker or forwarder to file the 5106 and act for them under a power of attorney. If you book through Amazon Global Logistics, Amazon says it can file the 5106 for you." },
+    { kind: "h2", text: "Step 2: Choose how to ship" },
+    { kind: "table", headers: ["Option", "How it works", "Good for"], rows: [
+      ["**Amazon Global Selling SEND**", "Amazon's cross-border shipping from India to fulfillment centers in the US, UK and Germany, booked through Seller Central. SEND Ocean (with Maersk) handles full container loads to the US.", "Sellers who want one booking flow and customs support"],
+      ["**Your own freight forwarder**", "You book air or sea freight, customs clearance and delivery to the FBA warehouse.", "Sellers with an existing forwarder, special cargo or price quotes to compare"],
+    ] },
+    { kind: "p", text: "Amazon offers new Global Selling sellers a **$200 credit** towards fulfillment costs if they use SEND to send eligible products within **90 days of listing**. Check the current offer terms in Seller Central." },
+    { kind: "h2", text: "Step 3: Export paperwork in India" },
+    { kind: "ul", items: [
+      "**LUT (Letter of Undertaking):** file it once a year on the GST portal and share it with your logistics partner for the shipping bill. Without it, you pay IGST upfront and claim a refund later.",
+      "**IEC, invoice and packing list:** your commercial invoice and packing list should match the units and values in your FBA shipment plan.",
+      "**Export benefits:** check whether your products qualify for RoDTEP or other schemes; see our [Indian export benefits guide](/blog/indian-export-benefits-rodtep-dak-ghar-niryat-kendra).",
+    ] },
+    { kind: "h2", text: "Step 4: Pack and label to FBA rules" },
+    { kind: "table", headers: ["Requirement", "US FBA limit"], rows: [
+      ["Box size", "No more than 25 inches on any side for standard boxes (FBA allows boxes up to 36 inches long since 20 June 2025)"],
+      ["Box weight", "50 lb maximum; up to 65 lb allowed with a \"Team Lift\" label on the top and sides"],
+      ["Oversize items", "A single item larger or heavier than these limits can ship in its own box"],
+      ["Box details", "Accurate carton weight and dimensions are required for every shipment"],
+    ] },
+    { kind: "ul", items: [
+      "Label every unit with its **FNSKU barcode** (unless it's eligible for manufacturer barcodes) and every carton with its **FBA box label**.",
+      "Cover or remove scannable barcodes on the outside of cartons with multiple units, so only unit labels scan.",
+      "Pack so contents don't move when the box is shaken. Sea freight takes weeks and handles cartons many times.",
+    ] },
+    { kind: "p", text: "**Do this in India, before dispatch.** Re-boxing or relabelling in the US costs far more and delays check-in." },
+    { kind: "h2", text: "Step 5: Customs filings and duties in the US" },
+    { kind: "ul", items: [
+      "**HTS code:** classify each product correctly. The code decides the duty rate and which US agency rules apply.",
+      "**Ocean freight:** the Importer Security Filing (ISF) must be filed at least **24 hours before the cargo is loaded** at the port in India. Your broker usually does this.",
+      "**Product rules:** some products need extra US approvals or testing. See our [US product compliance guide](/blog/us-product-compliance-cpsc-prop-65-amazon).",
+      "**Duties:** US tariffs on Indian goods have changed several times since 2025. India and the US announced on 14 December 2026 that an interim trade deal was substantially concluded, with a proposed 17% tariff on eligible goods, but the final rate had not been set. **Check the current rate for your HTS code with your customs broker before pricing.**",
+    ] },
+    { kind: "h2", text: "Step 6: Create the shipment and track check-in" },
+    { kind: "ol", items: [
+      "In Seller Central, go to **Send to Amazon** and add your products and quantities.",
+      "Choose SEND or your own carrier in the shipping step.",
+      "Print unit and box labels and send them to your factory or packer.",
+      "Share the FBA shipment IDs and destination with your forwarder.",
+      "After delivery, track receiving in Seller Central and raise a case for any missing units. See our guide to [US FBA fees](/blog/amazon-us-fba-fees-2026-2027) for inbound placement and storage costs.",
+    ] },
+    { kind: "faq", items: [
+      { q: "Can Amazon be the importer of record for my FBA shipment?", a: "No. Amazon, including its fulfillment centers, will not act as importer of record for FBA inventory. You or an entity you appoint must take that role. A non-resident importer files CBP Form 5106 to get an importer number." },
+      { q: "What is Amazon Global Selling SEND?", a: "SEND is Amazon's cross-border shipping service for Global Selling sellers, which ships inventory from India to Amazon fulfillment centers in the US, UK and Germany. For the US, SEND Ocean with Maersk covers full container loads." },
+      { q: "What are the FBA box limits for the US?", a: "Standard boxes can't exceed 25 inches on any side (FBA allows up to 36 inches in length since June 2025) or 50 lb. Boxes up to 65 lb are allowed with a Team Lift label. A single oversize item can exceed these limits." },
+      { q: "Do I need an LUT to export to Amazon US?", a: "It's strongly advised. With an LUT filed on the GST portal, you can export without paying IGST upfront. Without it, you pay IGST and claim a refund later." },
+    ] },
+    { kind: "sources", items: [
+      { title: "Amazon Seller Central (US): Import and export inventory", url: "https://sellercentral.amazon.com/gp/help/external/G201468520", note: "Amazon won't act as importer or exporter of record" },
+      { title: "Amazon Seller Central (US): Importer of record for FBA", url: "https://sellercentral.amazon.com/gp/help/external/200280280", note: "Ultimate consignee 'in care of FBA'" },
+      { title: "Amazon Seller Central (US): Amazon Global Logistics importer setup", url: "https://sellercentral.amazon.com/gp/help/external/ASFW4BD897LNTNN", note: "Non-resident IOR and CBP Form 5106" },
+      { title: "Amazon Global Selling India: Amazon Global Selling SEND", url: "https://sell.amazon.in/grow-your-business/amazon-global-selling/fulfillment/send", note: "India to US shipping; SEND Ocean with Maersk" },
+      { title: "Amazon Global Selling India: How it works", url: "https://sell.amazon.in/grow-your-business/amazon-global-selling/how-it-works", note: "LUT and IGST; IOR" },
+      { title: "Amazon Global Selling India: FBA launch offers", url: "https://sell.amazon.in/grow-your-business/amazon-global-selling/perfect-launch/fba", note: "$200 SEND credit within 90 days of listing" },
+      { title: "Amazon Seller Central (US): Shipping and routing requirements", url: "https://sellercentral.amazon.com/gp/help/external/G200141510", note: "25 in / 50 lb box limits; 65 lb with Team Lift label" },
+      { title: "Amazon Seller Forums: Maximum box length for FBA increases (20 Jun 2025)", url: "https://sellercentral.amazon.com/seller-forums/discussions/t/dae82165-50b2-4b52-99d9-a7e7db80caec", note: "36 in maximum length for FBA" },
+      { title: "Seller Labs: Freight forwarders and customs basics", url: "https://www.sellerlabs.com/knowledge-base/freight-forwarders-and-customs-basics-for-amazon-importers/", note: "ISF 24 hours before loading" },
+      { title: "Business Today: Timeline of India–US tariffs (15 Dec 2026)", url: "https://www.businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15", note: "Proposed 17% tariff on eligible goods; deal not yet in force" },
+    ] },
+  ],
+};
