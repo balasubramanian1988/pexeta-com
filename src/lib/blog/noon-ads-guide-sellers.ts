@@ -1,0 +1,85 @@
+import type { BlogPost } from "./types";
+
+export const noonAdsGuideSellers: BlogPost = {
+  slug: "noon-ads-guide-sellers",
+  title: "Noon Ads for Sellers: Product Ads, Brand Ads and Display Ads Explained",
+  titleTag: "Noon Ads Guide (2026): Product Ads, Brand Ads, Display Ads, Bidding and Targeting",
+  metaDescription:
+    "How advertising works on noon in the UAE and Saudi Arabia: the three self-serve ad types in Ad Manager, who can run each, Product Ads targeting and bidding options, the 200-SKU campaign limit, negative keywords, top-of-search bids and managed display minimums.",
+  excerpt:
+    "noon runs its own ad platform inside Seller Lab. Here's what Product Ads, Brand Ads and Display Ads do, who can use them, and how to set up your first Product Ads campaign.",
+  category: "Amazon UAE & Noon",
+  author: "Pexeta Team",
+  datePublished: "2026-12-26",
+  dateModified: "2026-12-26",
+  readMinutes: 5,
+  keywords: [
+    "noon ads",
+    "noon product ads",
+    "noon sponsored products",
+    "noon ad manager seller lab",
+    "noon brand ads",
+    "advertising on noon uae",
+  ],
+  verifyNote:
+    "Day 13 of the 15-day plan (26 Dec 2026). noon ad support centre: three self-serve types (Product, Brand, Display); Brand Ads only for brand owners or authorised reps; Display Ads for all active sellers; Managed Display minimum USD 1,500 in UAE, KSA or Egypt (General FAQs). Product Ads appear e.g. top of search; bids per click or per thousand impressions depending on model; auto or manual targeting; daily budgets (Understanding Self-Serve Ads). Create Product Ads: max 200 products; Dynamic Bid Up & Down (auto only), Down Only, Fixed; manual targeting keywords exact/phrase, products, categories; negatives up to 20 of each type; Top of Search increase up to 900%, start 100%; no end date recommended; daily budget, shared budgets. Brand Ads max 5 SKUs. Ads open to sellers regardless of location (help.noon.com FAQs). No CPC benchmarks claimed.",
+  body: [
+    { kind: "p", text: "noon has its own advertising platform, **noon ads**, run from **Ad Manager** inside Seller Lab. If you sell on noon in the UAE or Saudi Arabia (see [noon vs Amazon.ae](/blog/noon-vs-amazon-ae-uae-sellers)), ads are how you get your products into the top search positions while your listings build sales history." },
+    { kind: "quote", text: "**In short:** noon offers three self-serve ad types: **Product Ads** (individual products in search and other placements), **Brand Ads** (logo, headline and several products; brand owners only) and **Display Ads** (banners). Product Ads support **auto or manual targeting**, up to **200 products** per campaign, three bidding strategies, negative keywords and a **top-of-search bid increase of up to 900%**." },
+    { kind: "h2", text: "The ad types" },
+    { kind: "table", headers: ["Ad type", "What it does", "Who can run it"], rows: [
+      ["**Product Ads**", "Promote individual products in key placements, such as the top of relevant search results", "Sellers on noon"],
+      ["**Brand Ads**", "Logo, custom headline and multiple products, in banner and video formats; up to 5 SKUs per campaign", "Only the brand or its authorised representatives"],
+      ["**Display Ads** (self-serve)", "Static banners in high-visibility spots such as the homepage, for awareness or seasonal campaigns", "All active sellers, distributors and brands"],
+      ["**Managed Display**", "Display advertising run with noon's team, for branding and awareness", "Minimum spend of USD 1,500 in the UAE, KSA or Egypt"],
+    ] },
+    { kind: "p", text: "noon says its ad products are open to brands and sellers regardless of their location, so sellers based in India who sell on noon can use them." },
+    { kind: "h2", text: "Setting up a Product Ads campaign" },
+    { kind: "ol", items: [
+      "In **Seller Lab**, open the menu, go to **Ads and Promotions** and select **Ad Manager**.",
+      "Click **Create Campaign** and choose **Product Ads**.",
+      "**Add products** one by one or by bulk upload. A campaign can hold up to **200 products**.",
+      "**Choose a bidding strategy** (below).",
+      "**Choose targeting:** Auto, or Manual by keyword, product or category.",
+      "Add **negative keywords** if needed, and an optional **top-of-search** bid increase.",
+      "Name the campaign, set a start date (end date optional) and a **daily budget**, then launch.",
+    ] },
+    { kind: "h3", text: "Bidding strategies" },
+    { kind: "table", headers: ["Strategy", "How it works"], rows: [
+      ["Dynamic Bid (Up & Down)", "Raises bids when competition is high and lowers them when it's low. Auto targeting only."],
+      ["Dynamic Bid (Down Only)", "Lowers bids when competition is low."],
+      ["Fixed", "A set amount per click with no real-time changes."],
+    ] },
+    { kind: "h3", text: "Targeting options" },
+    { kind: "ul", items: [
+      "**Auto:** noon matches your products to searches. You set a default bid and can set separate bids by placement.",
+      "**Manual, keywords:** exact or phrase match.",
+      "**Manual, products:** target specific SKUs, for example competitors' listings.",
+      "**Manual, categories:** target categories and subcategories, optionally refined by brand.",
+      "**Negatives:** up to 20 negative keywords of each match type per campaign.",
+      "**Top of search:** increase bids for the top search placement by up to 900%. noon suggests starting at 100%.",
+    ] },
+    { kind: "p", text: "noon recommends leaving the **end date empty** so campaigns run continuously, and you can share one budget across several campaigns." },
+    { kind: "h2", text: "A simple starting structure" },
+    { kind: "ul", items: [
+      "**One auto campaign** for all products, on Dynamic Bid (Up & Down), to find which searches convert.",
+      "**Manual keyword campaigns** for your best sellers, using converting search terms from the auto campaign, on fixed or Down Only bids.",
+      "**A product-targeting campaign** on competitor and complementary listings.",
+      "Review search terms weekly, add negatives, and move budget to campaigns that are profitable. The bidding principles in our [Sponsored Products bidding guide](/blog/sponsored-products-bidding-strategies) apply here too.",
+    ] },
+    { kind: "p", text: "Remember to include VAT and noon's fees when working out a break-even return on ad spend; see our [UAE VAT guide](/blog/uae-vat-amazon-ae-noon-sellers)." },
+    { kind: "faq", items: [
+      { q: "What ad types does noon offer?", a: "Three self-serve types in Ad Manager: Product Ads, Brand Ads and Display Ads. noon also offers managed display advertising, with a minimum spend of USD 1,500 in the UAE, KSA or Egypt." },
+      { q: "Who can run Brand Ads on noon?", a: "Only the brand or its authorised representatives. Brand Ads campaigns can include up to 5 SKUs." },
+      { q: "How many products can be in a noon Product Ads campaign?", a: "Up to 200 products per campaign." },
+      { q: "Can sellers outside the UAE advertise on noon?", a: "noon says its ad products are available to brands and sellers regardless of their geographical location." },
+    ] },
+    { kind: "sources", items: [
+      { title: "noon ads support: General FAQs", url: "https://adsupport.noon.com/en/articles/10713709-general-faqs", note: "Ad types; Brand Ads eligibility; Managed Display minimum USD 1,500" },
+      { title: "noon ads support: Understanding self-serve ads", url: "https://adsupport.noon.com/portal/en/kb/articles/understanding-self-serve-ads", note: "Product, Brand and Display Ads; auto or manual targeting; daily budgets" },
+      { title: "noon ads support: Create a Product Ads campaign", url: "https://adsupport.noon.com/en/articles/10682293-create-a-product-ads-campaign", note: "200-product limit; bidding strategies; targeting; negatives; top-of-search up to 900%" },
+      { title: "noon ads support: Create a Brand Ads campaign", url: "https://adsupport.noon.com/portal/en/kb/articles/create-a-brand-ads-campaign", note: "Up to 5 SKUs per Brand Ads campaign" },
+      { title: "noon help centre: Ads support FAQs", url: "https://help.noon.com/portal/en/kb/articles/ads-support-faqs", note: "Available to sellers regardless of location" },
+    ] },
+  ],
+};
