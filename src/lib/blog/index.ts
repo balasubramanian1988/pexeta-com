@@ -17,8 +17,9 @@ import { shipFbaInventoryIndiaToUs } from "./ship-fba-inventory-india-to-us";
 import { noonAdsGuideSellers } from "./noon-ads-guide-sellers";
 import { amazonUsFbaReturnsGuideSellers } from "./amazon-us-fba-returns-guide-sellers";
 import { amazonVineUsUkSellersGuide } from "./amazon-vine-us-uk-sellers-guide";
+import { amazonMcfBuyWithPrimeShopifyUs } from "./amazon-mcf-buy-with-prime-shopify-us";
 
-const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers, amazonBrandRegistryUsTrademark, indianExportBenefitsRodtepDakGharNiryatKendra, ukcaVsCeMarkingAmazonUk, usProductComplianceCpscProp65Amazon, sponsoredBrandsVideoAmazonGuide, shipFbaInventoryIndiaToUs, noonAdsGuideSellers, amazonUsFbaReturnsGuideSellers, amazonVineUsUkSellersGuide];
+const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers, amazonBrandRegistryUsTrademark, indianExportBenefitsRodtepDakGharNiryatKendra, ukcaVsCeMarkingAmazonUk, usProductComplianceCpscProp65Amazon, sponsoredBrandsVideoAmazonGuide, shipFbaInventoryIndiaToUs, noonAdsGuideSellers, amazonUsFbaReturnsGuideSellers, amazonVineUsUkSellersGuide, amazonMcfBuyWithPrimeShopifyUs];
 
 export const POSTS: BlogPost[] = [...ALL].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
 export const POST_MAP: Record<string, BlogPost> = Object.fromEntries(ALL.map((p) => [p.slug, p]));
