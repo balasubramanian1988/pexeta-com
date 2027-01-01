@@ -20,8 +20,9 @@ import { amazonVineUsUkSellersGuide } from "./amazon-vine-us-uk-sellers-guide";
 import { amazonMcfBuyWithPrimeShopifyUs } from "./amazon-mcf-buy-with-prime-shopify-us";
 import { shopifyMarketsFromIndiaUsUkUae } from "./shopify-markets-from-india-us-uk-uae";
 import { shopifyTaxUsSalesTaxIndianSellers } from "./shopify-tax-us-sales-tax-indian-sellers";
+import { shopifyPlusVsAdvancedWhenToUpgrade } from "./shopify-plus-vs-advanced-when-to-upgrade";
 
-const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers, amazonBrandRegistryUsTrademark, indianExportBenefitsRodtepDakGharNiryatKendra, ukcaVsCeMarkingAmazonUk, usProductComplianceCpscProp65Amazon, sponsoredBrandsVideoAmazonGuide, shipFbaInventoryIndiaToUs, noonAdsGuideSellers, amazonUsFbaReturnsGuideSellers, amazonVineUsUkSellersGuide, amazonMcfBuyWithPrimeShopifyUs, shopifyMarketsFromIndiaUsUkUae, shopifyTaxUsSalesTaxIndianSellers];
+const ALL: BlogPost[] = [amazonUkVatOverseasSellers, amazonUsSalesTaxMarketplaceFacilitator, amazonUsFbaFees20262027, noonVsAmazonAe, startAmazonGlobalSellingFromIndia, amazonUkSellingFees2026, sponsoredProductsBiddingStrategies, uaeVatAmazonAeNoonSellers, amazonBrandRegistryUsTrademark, indianExportBenefitsRodtepDakGharNiryatKendra, ukcaVsCeMarkingAmazonUk, usProductComplianceCpscProp65Amazon, sponsoredBrandsVideoAmazonGuide, shipFbaInventoryIndiaToUs, noonAdsGuideSellers, amazonUsFbaReturnsGuideSellers, amazonVineUsUkSellersGuide, amazonMcfBuyWithPrimeShopifyUs, shopifyMarketsFromIndiaUsUkUae, shopifyTaxUsSalesTaxIndianSellers, shopifyPlusVsAdvancedWhenToUpgrade];
 
 export const POSTS: BlogPost[] = [...ALL].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
 export const POST_MAP: Record<string, BlogPost> = Object.fromEntries(ALL.map((p) => [p.slug, p]));
